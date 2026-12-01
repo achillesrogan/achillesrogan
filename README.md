@@ -27,8 +27,8 @@ Education: A.A.S. in Artificial Intelligence (May 2025).
 | Project | What it shows |
 | --- | --- |
 | [Portfolio](https://achillesrogan.com) | Security write-ups and project pages |
-| [Politidex](https://github.com/achillesrogan/politidex) | Open-source, non-profit civic data; live at [www.politidex.icu](https://www.politidex.icu); AI used with verification against official sources |
-| [Biometric App Lock](https://github.com/achillesrogan/biometricapplock) | Android Keystore-bound biometric unlock, no ads, no internet permission, signed 1.5 release |
+| [Politidex](https://github.com/achillesrogan/politidex) | Open-source, non-profit civic data project, in development; AI used with verification against official sources |
+| [Biometric App Lock](https://github.com/achillesrogan/biometricapplock) | Android Keystore-bound biometric unlock, no ads, no internet permission, signed 1.8 release |
 | [network-monitoring](https://github.com/achillesrogan/network-monitoring) | Python monitoring and DNS remediation in a lab topology |
 
 ## Contact
